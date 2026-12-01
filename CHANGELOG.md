@@ -9,6 +9,9 @@ Updated terms, and the new App Store pictures.
 
 - **Terms of Use and Privacy**: Bearings now carries the updated terms of December 1, 2026, which also
   cover Cowdrey.PDF, Golden Hour and Cowdrey One. The apps ask you to agree once more.
+- **Privacy label**: the iPhone and iPad app now declares the rounded position (about 100 m) it sends to
+  Open-Meteo for the ground elevation, as coarse location used only to make the app work, not linked to
+  you and never used for tracking. Nothing about what Bearings sends has changed.
 - **App Store**: new screenshots on the same layout and type as the rest of Bradley Cowdrey's apps.
 
 ## [2.4.0] - 2026-11-24
