@@ -6,4 +6,4 @@ External services: Open-Meteo (api.open-meteo.com) receives a position rounded t
 
 Regions: Bearings works the same in every region.
 
-Data: No data is collected; no ads; no in-app purchases; no accounts or user-generated content.
+Data: Coarse location only (the rounded position sent to Open-Meteo for elevation), for app functionality, not linked to the user and not used for tracking; no ads; no in-app purchases; no accounts or user-generated content.
