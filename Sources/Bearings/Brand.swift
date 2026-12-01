@@ -8,7 +8,7 @@ enum Brand {
     static let website = URL(string: "https://bradcowdrey.com")!
     static let legal = URL(string: "https://bradcowdrey.com/legal")!
     /// Bump when the terms change materially, so everyone is asked to agree again.
-    static let termsVersion = "2026-11-01"
+    static let termsVersion = "2026-12-01"
     static let repository = URL(string: "https://github.com/bradleycowdrey/bearings")!
     static let productPage = URL(string: "https://bradcowdrey.com/bearings")!
     static let releasesPage = URL(string: "https://github.com/bradleycowdrey/bearings/releases/latest")!

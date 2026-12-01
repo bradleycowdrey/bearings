@@ -3,6 +3,14 @@
 On a Mac, Bearings shows a banner when a new version is out. Every version is on
 [Releases](https://github.com/bradleycowdrey/bearings/releases).
 
+## [2.4.1] - 2026-12-01
+
+Updated terms, and the new App Store pictures.
+
+- **Terms of Use and Privacy**: Bearings now carries the updated terms of December 1, 2026, which also
+  cover Cowdrey.PDF, Golden Hour and Cowdrey One. The apps ask you to agree once more.
+- **App Store**: new screenshots on the same layout and type as the rest of Bradley Cowdrey's apps.
+
 ## [2.4.0] - 2026-11-24
 
 A new icon and Apple's own finish, to match the rest of Bradley Cowdrey's apps.

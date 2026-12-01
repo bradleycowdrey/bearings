@@ -7,7 +7,7 @@ object Brand {
     const val WEBSITE = "https://bradcowdrey.com"
     const val LEGAL = "https://bradcowdrey.com/legal"
     /** Bump when the terms change materially, so everyone is asked to agree again (same as Brand.swift). */
-    const val TERMS_VERSION = "2026-11-01"
+    const val TERMS_VERSION = "2026-12-01"
     const val REPOSITORY = "https://github.com/bradleycowdrey/bearings"
     const val PRODUCT_PAGE = "https://bradcowdrey.com/bearings"
     const val SHARE_MESSAGE = "Bearings: a compass with your latitude, longitude, elevation and a map, on one screen. Free and open source, by Bradley Cowdrey."
